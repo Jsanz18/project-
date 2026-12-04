@@ -1,26 +1,26 @@
-Fuction showFact() {
-	document.getElementById("fact").textcontent ="Planting trees helps absorb carbon dioxide.";
+function showFact() {
+	document.getElementById("fact").textContent ="Planting trees helps absorb carbon dioxide.";
 }
-Fuction ValidateForm(){
+function validateForm(){
 	 const name = document.getElementById("name").value;
 	 const nameErr = document.getElementById("name-error");
 	 const email = document.getElementById("email").value;
-	 const emailErr = document.getElemenById("email-error");
+	 const emailErr = document.getElementById("email-error");
 	 
 	 let isValid = true; 
 
-	 nameErr.textcontent = "";
-	 emailErr.textcontent = "";
+	 nameErr.textContent = "";
+	 emailErr.textContent = "";
 
-	 if(name === "" || name < 2){
+	 if(name === "" || name.length < 2){
 	 	//check here
-	 	nameErr.textcontent="please enter your name";
-	 	isvalid = false;
+	 	nameErr.textContent="please enter your name";
+	 	isValid = false;
 
 	 }
 
 	 if(email === "" || !email.includes("@") || ! email.includes(".") ){
-	 	emailErr.textcontent = "invalid email";
+	 	emailErr.textContent = "invalid email";
 	 	isValid = false;
 	 }
 	 if(isValid){
